@@ -1,0 +1,28 @@
+body{
+    background-color: bisque;
+    width: 90%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1,p{
+    text-align: center;
+    margin: auto;
+}
+
+label{
+    display: block;
+    margin: auto;
+}
+
+input,select{
+    display: block;
+    background-color: aquamarine;
+    border-radius: 20px;
+}
+
+#myform{
+    align-content: center;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Trip Registeration Form</title>
+        <link rel = "stylesheet" href="styles.css">
+    </head>
+    <body>
+        <form action="" id="myform">
+            <h1>Prepare your next trip with me.....</h1>
+            <p>Please take a moment to get in touch, i will get back to you shortly</p>
+            <div>
+                <div>
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                <div>
+                    <label for="the-email">Email Address</label>
+                    <input type="email" id="the-email" name="mail" required placeholder="Enter your Email Address">
+                </div>
+                <div>
+                    <label for="the-phone">Phone Number</label>
+                    <input type="tel" id="the-phone" name="phone" required placeholder="Enter your Phone Number">
+                </div>
+                <div>
+                    <label for="gender">Gender</label>
+                    <div>
+                        <input type="radio" name="gender" id="male" value="male">
+                        <label class="inline-label" for="male">Male</label>
+                    </div>
+                    <div>
+                        <input type="radio" name="gender" id="female" value="female">
+                        <label class="inline-label" for="female">Female</label>
+                    </div>
+                </div>
+                <div>
+                    <label for="date">Arriving Date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div>
+                    <label for="date">Departure Date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+                <div>
+                    <label for="file">Passport</label>
+                    <input type="file" name="file" id="file">
+                </div>
+            </div>
+        </form>
+
+    </body>
+</html>
